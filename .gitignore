@@ -880,7 +880,7 @@ venv.bak/
 
 # Data files
 *.csv
-*.json
+data/**/*.json
 *.xml
 *.parquet
 data/
